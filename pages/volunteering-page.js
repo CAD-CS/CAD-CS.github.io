@@ -15,7 +15,7 @@ const html = `
     </ul>
 </experience-card>
 
-<experience-card title='Set up & Strike Volunteer' organization='Vancouver International Film Festival' period='Sep - Oct 2026'>
+<experience-card title='Set up & Strike Volunteer' organization='Vancouver International Film Festival' period='Sep 2026'>
     <ul>
         <li>Assembled lighting and furniture setups for festival venues, helping ensure spaces were fully prepped and event-ready ahead of screenings.</li>
     </ul>
