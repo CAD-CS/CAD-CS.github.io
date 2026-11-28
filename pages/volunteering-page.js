@@ -9,7 +9,7 @@ const styles = `
 const html = `
 <h1>Community Involvement</h1>
 
-<experience-card title='General Volunteer' organization='Full Indie' period='Aug 2026 - Present'>
+<experience-card title='General Volunteer' organization='Full Indie (Monthly Meetup)' period='Aug 2026 - Oct 2026'>
     <ul>
         <li>Assisted event operations by checking in attendees and answering their questions.</li>
     </ul>
