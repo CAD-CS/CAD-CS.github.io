@@ -7,7 +7,14 @@ const styles = `
 `;
 
 const html = `
-<h1>Community Involvement</h1>
+<h1>Volunteering</h1>
+
+<experience-card title='Meet & Greet Volunteer' organization='Vancouver Gaming Expo' period='Dec 2026'>
+    <ul>
+        <li>Monitored meet-and-greet interactions between voice actors and attendees, upholding conduct guidelines and a welcoming environment.</li>
+        <li>Supported voice actors throughout the event, promptly handling requests such as refreshments, supplies and schedule updates.</li>
+    </ul>
+</experience-card>
 
 <experience-card title='General Volunteer' organization='Full Indie (Monthly Meetup)' period='Aug 2026 - Oct 2026'>
     <ul>
